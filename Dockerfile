@@ -7,7 +7,8 @@ RUN apk upgrade --no-cache
 USER haproxy
 
 EXPOSE 2375
-ENV ALLOW_RESTARTS=0 \
+ENV ALLOW_INSPECT=0 \
+    ALLOW_RESTARTS=0 \
     ALLOW_STOP=0 \
     ALLOW_START=0 \
     AUTH=0 \
